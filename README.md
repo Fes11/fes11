@@ -1,5 +1,7 @@
-## Hi there 👋
+## Hi! My name is Danil
+and I'm a backend developer using **Python** (Django, DRF). In the last year, I've also become interested in web development using **Vue** and **React**.
 
+I have a personal project that I've been working on for some time. It's an alternative to **Discord**. I'm fascinated by the technologies used in such projects, and I consider it a challenge to create something like this on my own.
 <!--
 **Fes11/fes11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
